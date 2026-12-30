@@ -2,18 +2,18 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>TU Munich</a>.
+subtitle: <a href='https://www.asg.ed.tum.de/esm/staff-members/schillinger-maybritt/'>TU Munich</a>.
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Caroline-Herschel-Str. 100</p>
+    <p>85521 Ottobrunn</p>
+    <p>Germany</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -22,17 +22,17 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a postdoc in the group 'Earth System Modelling' led by Prof. Niklas Boers at TU Munich.
+I am a postdoc in the group _Earth System Modelling_ led by Prof. Niklas Boers at TU Munich.
 
 My research interests lie at the intersection of statistics, machine learning and climate physics:
 
-    Using generative machine learning tools to downscale low-resolution climate model simulations
-    AI-emulation of land surface models
-    Generative modeling for weather and climate extremes
+- Using generative machine learning tools to downscale low-resolution climate model simulations
+- AI-emulation of land surface models
+- Generative modeling for weather and climate extremes
 
 Besides my work, I am passionate about science communication, in particular I like sharing some of my enthusiasm for maths, computer/climate science with school students.
