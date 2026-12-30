@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>TU Munich</a>.
+subtitle: <a href='https://www.asg.ed.tum.de/esm/staff-members/schillinger-maybritt/'>TU Munich</a>.
 
 profile:
   align: right
@@ -22,17 +22,17 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a postdoc in the group 'Earth System Modelling' led by Prof. Niklas Boers at TU Munich.
+I am a postdoc in the group _Earth System Modelling_ led by Prof. Niklas Boers at TU Munich.
 
 My research interests lie at the intersection of statistics, machine learning and climate physics:
 
-    Using generative machine learning tools to downscale low-resolution climate model simulations
-    AI-emulation of land surface models
-    Generative modeling for weather and climate extremes
+- Using generative machine learning tools to downscale low-resolution climate model simulations
+- AI-emulation of land surface models
+- Generative modeling for weather and climate extremes
 
 Besides my work, I am passionate about science communication, in particular I like sharing some of my enthusiasm for maths, computer/climate science with school students.
