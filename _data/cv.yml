@@ -19,8 +19,7 @@ cv:
         end_date: 2026
         highlights:
           - "Supervisor: Prof. Nicolai Meinshausen"
-          - Description 2.
-
+          - "Title: Probabilistic machine learning for climate modeling"
       - institution: Heidelberg University
         location: Heidelberg, Germany
         area: Mathematics
@@ -35,8 +34,8 @@ cv:
       - company: Alfred-Wegener institute
         position: Research intern
         location: Bremerhaven, Germany
-        start_date: Jan 2020
-        end_date: March 2020
+        start_date: 01/2020
+        end_date: 03/2020
         summary: Project on data assimilation for a simple climate model
       - company: ifeu
         position: Data science intern
