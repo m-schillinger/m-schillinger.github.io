@@ -38,7 +38,7 @@ cv:
         start_date: Jan 2020
         end_date: March 2020
         summary: Project on data assimilation for a simple climate model
-     - company: ifeu
+      - company: ifeu
         position: Data science intern
         location: Heidelberg, Germany
         start_date: Oct 2019
