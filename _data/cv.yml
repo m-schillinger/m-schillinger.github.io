@@ -18,7 +18,7 @@ cv:
         start_date: 2022
         end_date: 2026
         highlights:
-          - Supervisor: Prof. Nicolai Meinshausen
+          - "Supervisor: Prof. Nicolai Meinshausen"
           - Description 2.
 
       - institution: Heidelberg University
@@ -29,7 +29,7 @@ cv:
         end_date: 2022
         highlights:
           - Focus on probability and statistics
-          - Master’s thesis: Bayesian parameter estimation and uncertainty quantification for simple climate models, supervised by Prof. Robert Scheichl (mathematics) and Prof. Kira Rehfeld (climate physics)
+          - "Master’s thesis: Bayesian parameter estimation and uncertainty quantification for simple climate models, supervised by Prof. Robert Scheichl (mathematics) and Prof. Kira Rehfeld (climate physics)"
 
     Experience:
       - company: Alfred-Wegener institute
@@ -38,15 +38,13 @@ cv:
         start_date: Jan 2020
         end_date: March 2020
         summary: Project on data assimilation for a simple climate model
-     - company: ifeu 
+     - company: ifeu
         position: Data science intern
         location: Heidelberg, Germany
         start_date: Oct 2019
         end_date: Dec 2019
 
-
     Awards:
       - title: German Academic Scholarship Foundation
       - title: Heidelberg-Cambridge exchange student
         summary: Allowed to study at Cambridge University for one year.
-
