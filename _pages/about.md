@@ -35,4 +35,4 @@ My research interests lie at the intersection of statistics, machine learning an
 - AI-emulation of land surface models
 - Generative modeling for weather and climate extremes
 
-Besides my work, I am passionate about science communication, in particular I like sharing some of my enthusiasm for maths, computer/climate science with school students.
+Besides my work, I am passionate about [science communication](/outreach/), in particular I like sharing some of my enthusiasm for maths, computer/climate science with school students.
